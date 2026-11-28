@@ -1337,6 +1337,26 @@ class SettingsFragmentPresenter(
                 )
             )
             add(
+                SwitchSetting(
+                    editingSettings,
+                    BooleanSetting.SCREEN_TOP_STRETCH,
+                    R.string.emulation_top_screen_stretch,
+                    R.string.emulation_top_screen_stretch_description,
+                    BooleanSetting.SCREEN_TOP_STRETCH.key,
+                    BooleanSetting.SCREEN_TOP_STRETCH.defaultValue
+                )
+            )
+            add(
+                SwitchSetting(
+                    editingSettings,
+                    BooleanSetting.SCREEN_BOTTOM_STRETCH,
+                    R.string.emulation_bottom_screen_stretch,
+                    R.string.emulation_bottom_screen_stretch_description,
+                    BooleanSetting.SCREEN_BOTTOM_STRETCH.key,
+                    BooleanSetting.SCREEN_BOTTOM_STRETCH.defaultValue
+                )
+            )
+            add(
                 SingleChoiceSetting(
                     editingSettings,
                     IntSetting.SMALL_SCREEN_POSITION,

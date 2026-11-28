@@ -19,12 +19,6 @@ constexpr std::array android_config_omitted_keys = {
     Settings::Keys::use_gles, // Niche
     Settings::Keys::dump_command_buffers,
     Settings::Keys::use_display_refresh_rate_detection,
-    Settings::Keys::screen_top_stretch,
-    Settings::Keys::screen_top_leftright_padding,
-    Settings::Keys::screen_top_topbottom_padding,
-    Settings::Keys::screen_bottom_stretch,
-    Settings::Keys::screen_bottom_leftright_padding,
-    Settings::Keys::screen_bottom_topbottom_padding,
     Settings::Keys::mono_render_option,
     Settings::Keys::log_regex_filter, // Niche
     Settings::Keys::video_encoder,
@@ -298,6 +292,35 @@ static const char* android_config_default_file_content = (BOOST_HANA_STRING(R"(
 # 4: 16:10
 # 5: Stretch
 )") DECLARE_KEY(aspect_ratio) BOOST_HANA_STRING(R"(
+
+# Stretch the top screen to fill its whole window/display
+# Only applies when the top screen is shown on its own (Single Screen layout, or a
+# secondary display set to Top Screen Only). Ignores the aspect ratio setting.
+# 0 (default): Off, 1: On
+)") DECLARE_KEY(screen_top_stretch) BOOST_HANA_STRING(R"(
+
+# Left/right padding (in pixels) kept around the stretched top screen
+# Default value is 0
+)") DECLARE_KEY(screen_top_leftright_padding) BOOST_HANA_STRING(R"(
+
+# Top/bottom padding (in pixels) kept around the stretched top screen
+# Default value is 0
+)") DECLARE_KEY(screen_top_topbottom_padding) BOOST_HANA_STRING(R"(
+
+# Stretch the bottom screen to fill its whole window/display
+# Only applies when the bottom screen is shown on its own (Single Screen layout with
+# screens swapped, or a secondary display set to Bottom Screen Only). Ignores the aspect
+# ratio setting.
+# 0 (default): Off, 1: On
+)") DECLARE_KEY(screen_bottom_stretch) BOOST_HANA_STRING(R"(
+
+# Left/right padding (in pixels) kept around the stretched bottom screen
+# Default value is 0
+)") DECLARE_KEY(screen_bottom_leftright_padding) BOOST_HANA_STRING(R"(
+
+# Top/bottom padding (in pixels) kept around the stretched bottom screen
+# Default value is 0
+)") DECLARE_KEY(screen_bottom_topbottom_padding) BOOST_HANA_STRING(R"(
 
 # Whether or not the performance overlay should be displayed
 # 0 (default): Hidden, 1: Shown

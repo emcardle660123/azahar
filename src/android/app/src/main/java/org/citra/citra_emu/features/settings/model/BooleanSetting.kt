@@ -151,6 +151,12 @@ enum class BooleanSetting(
         CitraSettings.SECTION_LAYOUT,
         true
     ),
+    SCREEN_TOP_STRETCH(SettingKeys.screen_top_stretch(), CitraSettings.SECTION_LAYOUT, false),
+    SCREEN_BOTTOM_STRETCH(
+        SettingKeys.screen_bottom_stretch(),
+        CitraSettings.SECTION_LAYOUT,
+        false
+    ),
     SIMULATE_3DS_GPU_TIMINGS(
         SettingKeys.simulate_3ds_gpu_timings(),
         CitraSettings.SECTION_RENDERER,

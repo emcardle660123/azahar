@@ -59,6 +59,8 @@ object SettingKeys {
     external fun secondary_display_layout(): String
     external fun large_screen_proportion(): String
     external fun screen_gap(): String
+    external fun screen_top_stretch(): String
+    external fun screen_bottom_stretch(): String
     external fun small_screen_position(): String
     external fun custom_top_x(): String
     external fun custom_top_y(): String

@@ -545,6 +545,10 @@
     <string name="emulation_aspect_ratio">Aspect Ratio</string>
     <string name="emulation_switch_screen_layout">Landscape Screen Layout</string>
     <string name="emulation_switch_portrait_layout">Portrait Screen Layout</string>
+    <string name="emulation_top_screen_stretch">Stretch Top Screen</string>
+    <string name="emulation_top_screen_stretch_description">Fills the whole display with the top screen whenever it is shown on its own (Single Screen layout, or a secondary display set to Top Screen Only). Ignores the Aspect Ratio setting for that screen.</string>
+    <string name="emulation_bottom_screen_stretch">Stretch Bottom Screen</string>
+    <string name="emulation_bottom_screen_stretch_description">Fills the whole display with the bottom screen whenever it is shown on its own (screens swapped in Single Screen layout, or a secondary display set to Bottom Screen Only). The top screen keeps using the Aspect Ratio setting.</string>
     <string name="emulation_secondary_display_enable">Enable Secondary Display</string>
     <string name="emulation_secondary_display_enable_description">If disabled, Azahar will let Android manage connected displays. If this is enabled and multiple displays are connected, you can select which one Azahar will use in the Emulation Quick Menu</string>
     <string name="emulation_switch_secondary_layout">Secondary Display Layout</string>
